@@ -1,0 +1,36 @@
+{
+ "latest": "5.3.0",
+ "downloads": {
+  "apk": "download/TELL.apk",
+  "windows": "download/TELL.exe",
+  "mac": "download/TELL-mac.zip",
+  "linux": "download/TELL-linux.zip",
+  "html": "download/TELL.html"
+ },
+ "items": [
+  {
+   "v": "5.3.0",
+   "date": "2026-12-14",
+   "title": "TELL has a home",
+   "text": "The game now lives at its own site: play it in the browser, download it for Android, Windows and Mac, and read the news there. On Windows it is a single TELL.exe, nothing to unzip. After a case, Share result copies your grade and the interview as a strip of squares, without spoilers. Phones give a short buzz when a lie breaks or an approach backfires (Options › Sound). Speech balloons no longer squeeze against the edge of the room."
+  },
+  {
+   "v": "5.2.0",
+   "date": "2026-12-13",
+   "title": "Your progress follows you",
+   "text": "The game remembers your cases on every version, and the Windows and Mac apps no longer forget them between launches. New in Options › Game: a save code (TELL-XXXX-XXXX) to carry your cases to another phone or computer. Cases written by your own AI now stay on your device. Continue takes you straight to your next case, and solved files are stamped CLOSED on the case wall. News like this one now appears here."
+  },
+  {
+   "v": "5.1.0",
+   "date": "2026-12-11",
+   "title": "Kinder to phone speakers",
+   "text": "Deep bass made phone speakers rattle: it is filtered out on phones (Options › Sound › Speaker). Tutorial cards never cover what they explain. On small screens the suspect speaks in subtitles, so his face stays visible."
+  },
+  {
+   "v": "5.0.0",
+   "date": "2026-12-11",
+   "title": "A score of its own",
+   "text": "An original noir-jazz score that follows you from the menu to the verdict and tightens with the interview. New menus and options, one job at a time on phones, and a tutorial that stops the clock to show you each thing."
+  }
+ ]
+}
