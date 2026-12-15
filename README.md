@@ -223,7 +223,7 @@ The score was written for TELL. It is composed in code as MIDI and played with t
 | *Hot Seat* | Face-off |
 | *Afterwards* | Endings |
 
-There are also short cues for a closed case, a release, a broken lie and a backfire. The mix follows where you are: silence on pause and during transitions, muffled as if behind glass when the Handbook or a tutorial card is open, and lower under dialogue. There are no background noise loops, only a few room sounds (a drop of rain, a flickering light, the clock) and soft voice murmurs under each line.
+There are also short cues for a closed case, a release, a broken lie and a backfire. Clicks, stamps and flags are Kenney's interface sounds, used in thousands of games. The mix follows where you are: silence on pause and during transitions, muffled as if behind glass when the Handbook or a tutorial card is open, and lower under dialogue. There are no background noise loops, only a few room sounds (a drop of rain, a flickering light, the clock) and soft voice murmurs under each line.
 
 ## Controls
 
@@ -258,7 +258,7 @@ The Face-off keys are shown on its screen. Space and Enter move the tutorial car
 
 - **No engine and no framework.** It is plain JavaScript modules. Every character, face, room, monitor, evidence card and mugshot is **drawn in code** with Canvas 2D, so the game ships no images. The faces are procedural: brows, lids, gaze, mouth, sweat and blush are driven by the suspect's emotional state and personal tell.
 - **A body simulation.** Each suspect has a baseline and reacts physiologically to each approach, each claim and each lie: heart, breathing, skin conductance with its lag, pupils, blinks, gaze and face temperature. That simulation draws the monitors.
-- **Audio.** Everything goes through WebAudio, with sound effects synthesized live, and a mastering chain of high-pass, shelf and limiter that adapts to phone speakers.
+- **Audio.** Everything goes through WebAudio: interface sounds are short CC0 samples, room sounds and voice murmurs are synthesized live, and a mastering chain of high-pass, shelf and limiter that adapts to phone speakers.
 - **Online play** uses WebRTC through PeerJS. The Inspector's device runs the game and sends the Analyst what they need to see.
 - **Builds.** One `build.sh` makes every version:
   - a single self-contained HTML file with the fonts and music embedded;
@@ -271,6 +271,7 @@ The Face-off keys are shown on its screen. Space and Enter move the tutorial car
 **Game, writing, design and code:** Saad Serroukh, for *The Game Lab*, CentraleSupélec, 2026.
 
 - **Sound bank:** GeneralUser GS by S. Christian Collins
+- **Interface sounds:** Kenney, *Interface Sounds* and *UI Audio* (kenney.nl, CC0)
 - **Fonts** (SIL Open Font License): Big Shoulders Display, Barlow and Barlow Condensed, Courier Prime, IBM Plex Mono
 - **Libraries:** PeerJS (online play), Neutralinojs (desktop apps)
 
