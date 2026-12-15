@@ -1,5 +1,5 @@
 {
- "latest": "5.3.2",
+ "latest": "5.3.3",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.3.3",
+   "date": "2026-12-15",
+   "title": "Clearer lies, softer cards",
+   "text": "In training, the clock now stops once the skin bump of the known lie is on screen, and on phones the skin line is zoomed so the bump is easy to see. Tutorial cards and the pause of time use Kenney sounds too, with no extra noise after Next."
+  },
   {
    "v": "5.3.2",
    "date": "2026-12-15",
