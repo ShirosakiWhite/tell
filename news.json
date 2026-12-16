@@ -1,5 +1,5 @@
 {
- "latest": "5.3.3",
+ "latest": "5.3.4",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.3.4",
+   "date": "2026-12-16",
+   "title": "Quieter, cleaner sound",
+   "text": "No more swoosh when time stops or a menu opens, no more rain chirps, no hover sounds on touch screens, and the music only dips gently behind tutorial cards. The names of the vital signs sit on their own dark tab, so the lines never run through them."
+  },
   {
    "v": "5.3.3",
    "date": "2026-12-15",
