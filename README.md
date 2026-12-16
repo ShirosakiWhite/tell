@@ -213,11 +213,11 @@ The game pauses itself when you switch to another window or app.
 
 ## Sound
 
-The score was written for TELL. It is composed in code as MIDI and played with the free GeneralUser GS sound bank.
+The menu plays Erik Satie's *Gnossienne No. 1* (1890). The rest of the score was written for TELL, composed in code as MIDI. Everything is played with the free GeneralUser GS sound bank.
 
 | Track | Where |
 |---|---|
-| *Ninth Street, 11 PM* | Menus: noir jazz |
+| *Gnossienne No. 1*, Erik Satie (1890) | Menus: Satie's piano piece, played with the game's sound bank |
 | *Case File* | Reading the file |
 | *The Room* | The interview, two layers that tighten with the pressure |
 | *Hot Seat* | Face-off |
@@ -270,6 +270,7 @@ The Face-off keys are shown on its screen. Space and Enter move the tutorial car
 
 **Game, writing, design and code:** Saad Serroukh, for *The Game Lab*, CentraleSupélec, 2026.
 
+- **Menu music:** Erik Satie, *Gnossienne No. 1* (1890), from the Mutopia Project score typeset by Knute Snortum (CC BY-SA 4.0); the game's recording is shared under the same license
 - **Sound bank:** GeneralUser GS by S. Christian Collins
 - **Interface sounds:** Kenney, *Interface Sounds* and *UI Audio* (kenney.nl, CC0)
 - **Fonts** (SIL Open Font License): Big Shoulders Display, Barlow and Barlow Condensed, Courier Prime, IBM Plex Mono

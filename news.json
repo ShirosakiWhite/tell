@@ -1,5 +1,5 @@
 {
- "latest": "5.3.5",
+ "latest": "5.3.6",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.3.6",
+   "date": "2026-12-16",
+   "title": "Satie in the menu",
+   "text": "The menu now plays Erik Satie's Gnossienne No. 1 (1890) on piano. The Windows and Mac apps open full screen (Alt+F4 or Cmd+Q to quit)."
+  },
   {
    "v": "5.3.5",
    "date": "2026-12-16",
