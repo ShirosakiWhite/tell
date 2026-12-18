@@ -1,5 +1,5 @@
 {
- "latest": "5.3.6",
+ "latest": "5.3.7",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.3.7",
+   "date": "2026-12-18",
+   "title": "A harder face to read",
+   "text": "Suspects show much less on their face, and their reactions are shorter: the Analyst's monitors matter more. The LIE BROKEN flash and the Landed / Backfired labels are now kept for the training night. The case board card no longer freezes the screen before the questions are fully shown."
+  },
   {
    "v": "5.3.6",
    "date": "2026-12-16",
