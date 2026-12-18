@@ -211,6 +211,7 @@ The game pauses itself when you switch to another window or app.
 - **Save code.** Options › Game › Save code gives you a short code like `TELL-Q000-0000-Y`. Type it on another phone or computer and your solved cases are added there. There is no account and no server.
 - **News.** The News tab in the menu shows what changed, and a small dot means there is something new. Every copy of the game carries its own notes, so this works offline. When online, it also reads the latest news from this site.
 - **Updates.** When a new version is out, the game says so and links to the right download for your device: Android, Windows, Mac or the HTML file. The web version only needs a reload.
+- **Privacy.** No account, no ads, no tracking. See the [privacy policy](privacy.html).
 
 ## Sound
 
