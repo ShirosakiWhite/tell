@@ -1,5 +1,5 @@
 {
- "latest": "5.4.5",
+ "latest": "5.4.6",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.4.6",
+   "date": "2026-12-18",
+   "title": "Better online play",
+   "text": "Online, each player now reads the tutorial cards at their own pace: the Inspector waits for the Analyst before the interview starts, and can still continue anyway. The Analyst gets the case file too (File, at the top). A new Monitors button keeps the room small and gives the screen to the monitors; it is on by default on phones. If the other player leaves, the screen comes back clean, and a lost connection is noticed within a few seconds."
+  },
   {
    "v": "5.4.5",
    "date": "2026-12-18",
