@@ -1,5 +1,5 @@
 {
- "latest": "5.4.0",
+ "latest": "5.4.1",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.4.1",
+   "date": "2026-12-18",
+   "title": "On every screen",
+   "text": "iPhone and iPad: open the site in Safari, then Share › Add to Home Screen, and TELL opens full screen like an app. Online games work between any two devices: browser, Android, Windows, Mac or Linux."
+  },
   {
    "v": "5.4.0",
    "date": "2026-12-18",

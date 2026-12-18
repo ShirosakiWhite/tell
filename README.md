@@ -11,6 +11,7 @@
   <a href="download/TELL.exe">Windows</a> ·
   <a href="download/TELL-mac.zip">Mac</a> ·
   <a href="download/TELL-linux.zip">Linux</a> ·
+  <a href="https://shirosakiwhite.github.io/tell/">iPhone (Add to Home Screen)</a> ·
   <a href="download/TELL.html">Offline file</a>
 </p>
 
@@ -106,7 +107,7 @@ The **Handbook** (H) is the Analyst's decision key: which signals mean which sta
 - **Claims** are numbered in the transcript: **K** for the calibration answers whose truth is known, **C** for claims, and **A** for admissions. A flag can be changed until the end.
 - **Confronting** with the wrong evidence, or confronting a claim that was true, costs patience and makes him close up.
 - **Not every suspect is guilty of what the file says.** Push a frightened, innocent person too hard and you can get a **false confession**. The game records it as one, not as a win.
-- **The case board.** Before the charge you answer three questions together, *what happened*, *why*, and *who, when, where*, from what you heard and from the evidence. You need it to get an S.
+- **The case board.** Before the charge you answer three questions together, *what happened*, *why*, and *who, when, where*. You cannot guess your way through it: each question opens only when you break the lie that hides it, or get the whole story. What you never got out of him stays blacked out, and you can still charge with what you have. Every open question also offers *We can't say*: a wrong answer costs more than a blank. You need the whole board right to get an S.
 
 <table>
   <tr>
@@ -161,7 +162,7 @@ https://shirosakiwhite.github.io/tell/
 **Modes**
 
 - **Same screen.** The Inspector uses the keyboard and the Analyst the mouse, or both share one phone.
-- **Online, two devices.** The Inspector hosts and gets a 4-letter code. The Analyst joins from another computer or a phone and gets the monitors, the stamps and the transcript. The Inspector no longer sees the instruments, so you really have to talk: sit side by side or call each other. Tutorial cards show on both screens and either player can continue.
+- **Online, two devices — any two.** A phone in a browser, the Android app, a Windows PC and a Mac can play together: the Inspector hosts and gets a 4-letter code. The Analyst joins from another computer or a phone and gets the monitors, the stamps and the transcript. The Inspector no longer sees the instruments, so you really have to talk: sit side by side or call each other. Tutorial cards show on both screens and either player can continue.
 - **Face-off.** One of you plays the suspect. The suspect secretly reads the truth, then answers six questions, truthfully or not. On the A and D keys you pick answers, and you hold Space in rhythm to keep your body calm. The interrogator watches the instruments and has three LIE calls, then decides: guilty or innocent? Two rounds, then you swap seats.
 - **Watch a demo.** An autopilot plays a whole case, and a narrator explains each move.
 
@@ -175,7 +176,7 @@ https://shirosakiwhite.github.io/tell/
 | Lawyer patience | 5 marks | 4 marks | 3 marks |
 | Time to choose | no limit | 25 s | 12 s |
 | Breaks (Take five) | 3 | 2 | 1 |
-| Baseline on the monitors | shown, with differences | shown, with differences | **hidden** |
+| Baseline on the monitors | line and numbers | line only, no numbers | **hidden** |
 | Hints and feedback on reads | yes | no | no |
 | Sensors | clean | normal | noisy, with glitches |
 | Face | expressive | subtle | very subtle |
@@ -248,6 +249,7 @@ The Face-off keys are shown on its screen. Space and Enter move the tutorial car
 | Device | File | Notes |
 |---|---|---|
 | Any browser | **[Play online](https://shirosakiwhite.github.io/tell/)** | Always the latest version. Works on phones, and can be installed from the browser menu (*Add to home screen*). Plays offline after the first visit. |
+| iPhone / iPad | **[Play online](https://shirosakiwhite.github.io/tell/)** in Safari | Tap **Share › Add to Home Screen**: TELL gets its own icon and opens full screen, like an app, and works offline after the first visit. |
 | Android | [TELL.apk](download/TELL.apk) | Allow installs from your browser when Android asks. Full screen, landscape. |
 | Windows 10 / 11 | [TELL.exe](download/TELL.exe) | One file, nothing to install or unzip. The game is not signed, so on the blue SmartScreen warning click **More info → Run anyway**. |
 | Mac (Intel and Apple Silicon) | [TELL-mac.zip](download/TELL-mac.zip) | Unzip it. The first time, **right-click TELL.app → Open**. If macOS says the app is damaged, run `xattr -cr TELL.app` in Terminal. |
