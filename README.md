@@ -285,6 +285,6 @@ This repository only holds the playable builds. The source code is in a **privat
 - **Sound bank:** GeneralUser GS by S. Christian Collins
 - **Interface sounds:** Kenney, *Interface Sounds* and *UI Audio* (kenney.nl, CC0)
 - **Fonts** (SIL Open Font License): Big Shoulders Display, Barlow and Barlow Condensed, Courier Prime, IBM Plex Mono
-- **Libraries:** PeerJS (online play), Neutralinojs (desktop apps)
+- **Libraries:** PeerJS (online play), Neutralinojs (desktop apps), jsonrepair by Jos de Jong (repairs the AI's answers, ISC licence)
 
 <p align="center"><i>Every body tells.</i></p>

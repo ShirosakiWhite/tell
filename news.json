@@ -1,5 +1,5 @@
 {
- "latest": "5.4.2",
+ "latest": "5.4.3",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.4.3",
+   "date": "2026-12-18",
+   "title": "Quiet in the background",
+   "text": "The music and sounds stop when you leave the app or lock the phone, and come back when you return. When an AI sends back a case with a small formatting slip, the game now repairs it instead of failing."
+  },
   {
    "v": "5.4.2",
    "date": "2026-12-18",
