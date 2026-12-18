@@ -351,7 +351,7 @@ This repository only holds the playable builds. The source code is in a **privat
 
 ## Credits
 
-**Game, writing, design and code:** Saad Serroukh, for *The Game Lab*, CentraleSupélec, 2026 (GameLab CS 2026 - 2027), with Claude (Anthropic) as a coding assistant.
+**Game, writing, design and code:** Saad Serroukh, for *The Game Lab*, CentraleSupélec, 2026 (GameLab CS 2026 - 2027).
 
 - **Menu music:** Erik Satie, *Gnossienne No. 1* (1890), from the Mutopia Project score typeset by Knute Snortum (CC BY-SA 4.0); the game's recording is shared under the same license
 - **Sound bank:** GeneralUser GS by S. Christian Collins
