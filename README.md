@@ -269,6 +269,14 @@ The Face-off keys are shown on its screen. Space and Enter move the tutorial car
   - a Neutralino desktop build: one Windows `.exe` with the game embedded, a universal Mac app and Linux;
   - an Android WebView app.
 
+## Continue TELL
+
+TELL is meant to keep growing after this class. If you are a student and want to work on it, for example to write new cases, add a mode or improve the Analyst's monitors, you are welcome.
+
+This repository only holds the playable builds. The source code is in a **private repository**: the game's code, the music tools, the build script and the notes that explain how everything fits together.
+
+**To get access, contact Saad Serroukh:** [open an issue](https://github.com/ShirosakiWhite/tell/issues/new?title=Access%20to%20the%20TELL%20source) here with your name, your class and what you would like to do. You will be given access to the source repository.
+
 ## Credits
 
 **Game, writing, design and code:** Saad Serroukh, for *The Game Lab*, CentraleSupélec, 2026.
