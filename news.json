@@ -1,5 +1,5 @@
 {
- "latest": "5.4.4",
+ "latest": "5.4.5",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -9,10 +9,16 @@
  },
  "items": [
   {
+   "v": "5.4.5",
+   "date": "2026-12-18",
+   "title": "A harder face to read",
+   "text": "The suspect's face now shows an emotion for two or three seconds after each reaction, then settles: blushing, a clenched jaw or a fist no longer stay on. To know what he feels the rest of the time, the Inspector needs the Analyst and the monitors. Before each interview a short loading screen prepares all the music, so the sound starts clean on phones. Long captions in the opening panels fit on small screens."
+  },
+  {
    "v": "5.4.4",
    "date": "2026-12-18",
    "title": "Quicker, clearer, cleaner",
-   "text": "Lines are typed and held faster by default, with a new Very fast setting (Options › Game › Text speed). When the Inspector repeats a claim, it is always in quotes, so it is clear these are the suspect's words. On phones, the sound no longer crackles when an interview starts."
+   "text": "Lines are typed and held faster by default, with a new Very fast setting (Options › Game › Text speed). When the Inspector repeats what the suspect said, it now reads naturally: \"So you never went near the theatre?\" On phones, the sound no longer crackles when an interview starts."
   },
   {
    "v": "5.4.3",
