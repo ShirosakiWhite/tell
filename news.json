@@ -1,5 +1,5 @@
 {
- "latest": "5.4.3",
+ "latest": "5.4.4",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.4.4",
+   "date": "2026-12-18",
+   "title": "Quicker, clearer, cleaner",
+   "text": "Lines are typed and held faster by default, with a new Very fast setting (Options › Game › Text speed). When the Inspector repeats a claim, it is always in quotes, so it is clear these are the suspect's words. On phones, the sound no longer crackles when an interview starts."
+  },
   {
    "v": "5.4.3",
    "date": "2026-12-18",
