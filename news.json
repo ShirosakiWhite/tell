@@ -1,5 +1,5 @@
 {
- "latest": "5.4.1",
+ "latest": "5.4.2",
  "downloads": {
   "apk": "download/TELL.apk",
   "windows": "download/TELL.exe",
@@ -8,6 +8,12 @@
   "html": "download/TELL.html"
  },
  "items": [
+  {
+   "v": "5.4.2",
+   "date": "2026-12-18",
+   "title": "Proofread",
+   "text": "All the game's English (about 60,000 words) went through a spell checker and a grammar checker. Two small fixes."
+  },
   {
    "v": "5.4.1",
    "date": "2026-12-18",
